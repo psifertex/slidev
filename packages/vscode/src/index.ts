@@ -4,6 +4,7 @@ import { useLanguageClient } from './languageClient'
 import { useLmTools } from './lmTools'
 import { activeEntry, useProjects } from './projects'
 import { useAnnotations } from './views/annotations'
+import { useFoldedTitles } from './views/foldedTitles'
 import { useFoldings } from './views/foldings'
 import { logger } from './views/logger'
 import { usePreviewWebview } from './views/previewWebview'
@@ -23,6 +24,7 @@ const { activate, deactivate } = defineExtension(() => {
   usePreviewWebview()
   useAnnotations()
   useFoldings()
+  useFoldedTitles()
 
   // language server
   const labsInfo = useLanguageClient()

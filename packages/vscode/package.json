@@ -392,6 +392,12 @@
           "description": "Display line numbers in code blocks",
           "default": true
         },
+        "slidev.folded-slide-titles": {
+          "type": "boolean",
+          "scope": "window",
+          "description": "Display the slide title next to collapsed slides",
+          "default": true
+        },
         "slidev.preview-sync": {
           "type": "boolean",
           "scope": "window",

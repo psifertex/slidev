@@ -6,6 +6,7 @@ export const config = defineConfig<{
   'host': string
   'annotations': boolean
   'annotations-line-numbers': boolean
+  'folded-slide-titles': boolean
   'preview-sync': boolean
   'include': string[]
   'exclude': string
